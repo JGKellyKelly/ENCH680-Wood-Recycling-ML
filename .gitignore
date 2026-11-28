@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ENCH 680 Project
+/.venv/
+/data/
+/results/
+/figures/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.xlsx
+*.csv
+*.html
+.env
+
+
+/.venv/
+/data/
+/results/
+/figures/
+/.vscode/
+*.html
